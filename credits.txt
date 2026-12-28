@@ -1,0 +1,13 @@
+Poop Simulator · 拉屎模拟器
+
+Contains Ordnance Survey data © Crown copyright and database right 2026
+OS OpenMap – Local, TQ, October 2026. Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Paris · IGN, BD TOPO® (2026-12-27). Licence Ouverte 2.0.
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Street footprints, roads, heights and vegetation adapted for a fictional game world.
+
+three.js r180 · MIT · Copyright © 2010–2025 three.js authors. Full notice in the game script.
+Character meshes and clothing adapted from MPFB and MakeHuman CC0 assets.
+Selected materials and scenery from Poly Haven (CC0).
+Original music generated with Doubao Seed Audio 1.0. Voices and sound effects generated with ElevenLabs.
